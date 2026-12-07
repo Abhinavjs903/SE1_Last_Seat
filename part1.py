@@ -27,7 +27,7 @@ def load_trains(data_dir):
 
 
 def validate_request(request, trains):
-    action = request["action"].strip()
+    action = request["action"]
     user_id = request["user_id"].strip()
     train_id = request["train_id"].strip()
     seats_text = request["seats"].strip()
