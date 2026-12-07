@@ -25,7 +25,7 @@ def expire_holds(current_time, holds, occupied_seats):
 
 
 def process_requests(data_dir, out_dir):
-    trains = load_trains(data_dir)
+    trains = load_trains(Path(data_dir))
 
     holds = {}
     occupied_seats = {}
